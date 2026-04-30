@@ -1,0 +1,9 @@
+{
+	"projectId": 1,
+	"projectName": "Airport Security Sucks! Flight Delayed",
+	"scene": "SampleScene",
+	"creator": "Makarius",
+	"version": "2.0.4",
+	"port": 8000,
+	"application": "Unity 6000.0.72f1"
+}

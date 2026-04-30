@@ -1,0 +1,276 @@
+2026-04-30 19:46:56.2974 [INFO; Root]  KinematicSoup Technologies Inc.
+2026-04-30 19:46:56.3029 [INFO; Root]  Scene Fusion Server 2.0.4asl
+2026-04-30 19:46:56.3330 [DEBUG; Root]  Loading Asset Scripts
+2026-04-30 19:46:56.3341 [DEBUG; Root]  Loading Room Configs
+2026-04-30 19:46:56.3355 [DEBUG; Root]  Loading entity prefabs
+2026-04-30 19:46:56.3355 [DEBUG; Root]  Loading entity instances
+2026-04-30 19:46:56.3359 [DEBUG; Root]  Initializing scripts
+2026-04-30 19:46:56.3444 [INFO; Root]  Loading config.json
+2026-04-30 19:46:56.3445 [INFO; Root]  ProjectId: 1
+2026-04-30 19:46:56.3445 [INFO; Root]  Tier: SF Unity LAN
+2026-04-30 19:46:56.3445 [INFO; Root]  Terrain Editing: True
+2026-04-30 19:46:56.3445 [INFO; Root]  Object Limit: Unlimited
+2026-04-30 19:46:56.3850 [DEBUG; Root]  Room setup complete
+2026-04-30 19:46:56.3857 [INFO;  .⁑]  Starting room 0
+2026-04-30 19:46:56.3858 [INFO; Root]  Sending client updates every 6 frames
+2026-04-30 19:46:56.3859 [INFO; Root]  Setting player limit to 2
+2026-04-30 19:46:56.3859 [INFO; Root]  Opening TCP port 8000
+2026-04-30 19:46:57.8411 [INFO; Root]  Client(id = 1, address = 127.0.0.1:64297) connected
+2026-04-30 19:46:57.8445 [DEBUG; Root]  Client(id = 1, address = 127.0.0.1:64297) model validated
+2026-04-30 19:46:57.8786 [INFO; Authentication]  Client(id = 1, address = 127.0.0.1) authenticated.
+2026-04-30 19:46:57.8807 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Connection [account = Makarius, address = 127.0.0.1]
+2026-04-30 19:46:58.4258 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 85 B (1), Config: 53 B (1), String Table: 32 B
+2026-04-30 19:46:58.4270 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 168 B (2), String Table: 71 B, Config: 53 B (1), SceneSubscriptions: 44 B (1)
+2026-04-30 19:46:58.4283 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 193 B (3), String Table: 80 B, Config: 53 B (1), SceneSubscriptions: 44 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.4292 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 474 B (4), Avatar: 198 B (1), String Table: 163 B, Config: 53 B (1), SceneSubscriptions: 44 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8329 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 680 B (5), String Table: 284 B, Avatar: 198 B (1), AssetPath: 69 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8329 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 791 B (6), String Table: 326 B, Avatar: 198 B (1), AssetPath: 138 B (2), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8329 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 925 B (7), String Table: 391 B, AssetPath: 207 B (3), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8330 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 1.08 kB (8), String Table: 498 B, AssetPath: 259 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8330 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 1.27 kB (9), String Table: 612 B, AssetPath: 328 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8335 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 5.21 kB (10), Asset: 2.9 kB (1), String Table: 1.65 kB, AssetPath: 328 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8335 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 5.36 kB (11), Asset: 2.9 kB (1), String Table: 1.74 kB, AssetPath: 397 B (6), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8336 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 8.38 kB (12), Asset: 5.82 kB (2), String Table: 1.83 kB, AssetPath: 397 B (6), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8385 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 23 object(s).
+Total: 205 kB (35), Component: 196 kB (19), Asset: 5.82 kB (2), String Table: 2.45 kB, AssetPath: 397 B (6), GameObject: 220 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8386 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 205 kB (36), Component: 196 kB (19), Asset: 5.82 kB (2), String Table: 2.53 kB, AssetPath: 466 B (7), GameObject: 220 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8387 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 208 kB (37), Component: 196 kB (19), Asset: 8.75 kB (3), String Table: 2.61 kB, AssetPath: 466 B (7), GameObject: 220 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8388 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 211 kB (38), Component: 196 kB (19), Asset: 11.7 kB (4), String Table: 2.71 kB, AssetPath: 466 B (7), GameObject: 220 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8389 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 211 kB (39), Component: 196 kB (19), Asset: 11.7 kB (4), String Table: 2.79 kB, AssetPath: 535 B (8), GameObject: 220 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8389 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 211 kB (40), Component: 196 kB (19), Asset: 11.7 kB (4), String Table: 2.87 kB, AssetPath: 604 B (9), GameObject: 220 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8390 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 214 kB (41), Component: 196 kB (19), Asset: 14.6 kB (5), String Table: 2.96 kB, AssetPath: 604 B (9), GameObject: 220 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8391 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 8 object(s).
+Total: 220 kB (49), Component: 201 kB (26), Asset: 14.6 kB (5), String Table: 3.07 kB, AssetPath: 604 B (9), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8392 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 223 kB (50), Component: 201 kB (26), Asset: 17.5 kB (6), String Table: 3.15 kB, AssetPath: 604 B (9), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8393 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 226 kB (51), Component: 201 kB (26), Asset: 20.4 kB (7), String Table: 3.23 kB, AssetPath: 604 B (9), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8393 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 229 kB (52), Component: 201 kB (26), Asset: 23.3 kB (8), String Table: 3.3 kB, AssetPath: 604 B (9), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8394 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 229 kB (53), Component: 201 kB (26), Asset: 23.3 kB (8), String Table: 3.33 kB, AssetPath: 673 B (10), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8394 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 230 kB (54), Component: 201 kB (26), Asset: 23.3 kB (8), String Table: 3.48 kB, AssetPath: 742 B (11), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8394 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 230 kB (55), Component: 201 kB (26), Asset: 23.3 kB (8), String Table: 3.62 kB, AssetPath: 811 B (12), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8395 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 233 kB (56), Component: 201 kB (26), Asset: 26.2 kB (9), String Table: 3.69 kB, AssetPath: 811 B (12), GameObject: 296 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8396 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 9 object(s).
+Total: 234 kB (65), Component: 202 kB (33), Asset: 26.2 kB (9), String Table: 3.85 kB, AssetPath: 811 B (12), GameObject: 436 B (7), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8396 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 237 kB (66), Component: 202 kB (33), Asset: 29.1 kB (10), String Table: 3.92 kB, AssetPath: 811 B (12), GameObject: 436 B (7), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8397 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 9 object(s).
+Total: 237 kB (75), Component: 202 kB (40), Asset: 29.1 kB (10), String Table: 3.98 kB, AssetPath: 811 B (12), GameObject: 564 B (9), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8397 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 237 kB (76), Component: 202 kB (40), Asset: 29.1 kB (10), String Table: 3.99 kB, AssetPath: 880 B (13), GameObject: 564 B (9), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8398 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 241 kB (77), Component: 202 kB (40), Asset: 32.5 kB (11), String Table: 4.21 kB, AssetPath: 880 B (13), GameObject: 564 B (9), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8399 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 244 kB (78), Component: 202 kB (40), Asset: 35.4 kB (12), String Table: 4.27 kB, AssetPath: 880 B (13), GameObject: 564 B (9), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8399 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 244 kB (79), Component: 202 kB (40), Asset: 35.4 kB (12), String Table: 4.28 kB, AssetPath: 949 B (14), GameObject: 564 B (9), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8400 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 247 kB (80), Component: 202 kB (40), Asset: 38.6 kB (13), String Table: 4.36 kB, AssetPath: 949 B (14), GameObject: 564 B (9), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8401 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 15 object(s).
+Total: 249 kB (95), Component: 203 kB (52), Asset: 38.6 kB (13), String Table: 4.59 kB, AssetPath: 949 B (14), GameObject: 732 B (12), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8401 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 249 kB (96), Component: 203 kB (52), Asset: 38.6 kB (13), String Table: 4.61 kB, AssetPath: 1.02 kB (15), GameObject: 732 B (12), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8401 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 249 kB (97), Component: 203 kB (52), Asset: 38.6 kB (13), String Table: 4.66 kB, AssetPath: 1.09 kB (16), GameObject: 732 B (12), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 19:46:58.8411 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 143 object(s).
+Total: 312 kB (240), Component: 260 kB (162), Asset: 38.6 kB (13), String Table: 7.25 kB, GameObject: 2.66 kB (40), AssetPath: 1.09 kB (16), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 198 B (1), OcclusionSettings: 76 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 19:49:40.4275 [INFO; Root]  Client(id = 2, address = 26.133.55.159:57952) connected
+2026-04-30 19:49:40.4696 [DEBUG; Root]  Client(id = 2, address = 26.133.55.159:57952) model validated
+2026-04-30 19:49:40.5258 [INFO; Authentication]  Client(id = 2, address = 26.133.55.159) authenticated.
+2026-04-30 19:49:40.5259 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Connection [account = bublik?, address = 26.133.55.159]
+2026-04-30 19:49:42.5000 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 312 kB (241), Component: 260 kB (162), Asset: 38.6 kB (13), String Table: 7.28 kB, GameObject: 2.66 kB (40), AssetPath: 1.09 kB (16), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 198 B (1), SceneSubscriptions: 104 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 19:49:42.5001 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 312 kB (242), Component: 260 kB (162), Asset: 38.6 kB (13), String Table: 7.37 kB, GameObject: 2.66 kB (40), AssetPath: 1.09 kB (16), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 104 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 19:50:18.8945 [INFO; Root]  Client(id = 1, address = 127.0.0.1:64297) disconnected: 2-End of file
+2026-04-30 19:50:18.8977 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Disconnection [account = Makarius, address = 127.0.0.1]
+2026-04-30 19:50:18.8994 [INFO; Root]  Client 1 disconnecting temporarily.
+2026-04-30 19:50:18.9014 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 2 object(s).
+Total: 312 kB (240), Component: 260 kB (162), Asset: 38.6 kB (13), String Table: 7.37 kB, GameObject: 2.66 kB (40), AssetPath: 1.09 kB (16), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 198 B (1), OcclusionSettings: 76 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 19:50:22.0122 [INFO; Root]  Client(id = 3, address = 127.0.0.1:64374) connected
+2026-04-30 19:50:22.0154 [DEBUG; Root]  Client(id = 3, address = 127.0.0.1:64374) model validated
+2026-04-30 19:50:22.0189 [INFO; Authentication]  Client(id = 3, address = 127.0.0.1) authenticated.
+2026-04-30 19:50:22.0190 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Connection [account = Makarius, address = 127.0.0.1]
+2026-04-30 19:50:29.6530 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 312 kB (241), Component: 260 kB (162), Asset: 38.6 kB (13), String Table: 7.37 kB, GameObject: 2.66 kB (40), AssetPath: 1.09 kB (16), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 198 B (1), SceneSubscriptions: 104 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 19:50:29.6530 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 312 kB (242), Component: 260 kB (162), Asset: 38.6 kB (13), String Table: 7.37 kB, GameObject: 2.66 kB (40), AssetPath: 1.09 kB (16), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 104 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 19:56:49.1289 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 312 kB (243), Component: 260 kB (162), Asset: 38.7 kB (13), String Table: 7.53 kB, GameObject: 2.66 kB (40), AssetPath: 1.16 kB (17), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 19:59:05.6314 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 313 kB (244), Component: 260 kB (162), Asset: 38.7 kB (13), String Table: 7.62 kB, GameObject: 2.66 kB (40), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:00:14.0536 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 1 object(s).
+Total: 313 kB (243), Component: 260 kB (161), Asset: 38.7 kB (13), String Table: 7.62 kB, GameObject: 2.66 kB (40), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:00:31.3356 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 2 object(s).
+Total: 313 kB (245), Component: 260 kB (162), Asset: 38.7 kB (13), String Table: 7.62 kB, GameObject: 2.7 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:00:42.5032 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 313 kB (246), Component: 260 kB (163), Asset: 38.7 kB (13), String Table: 7.63 kB, GameObject: 2.72 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:01:45.7039 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 1 object(s).
+Total: 313 kB (245), Component: 260 kB (162), Asset: 38.7 kB (13), String Table: 7.63 kB, GameObject: 2.72 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:01:47.1246 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 313 kB (246), Component: 260 kB (163), Asset: 38.7 kB (13), String Table: 7.63 kB, GameObject: 2.72 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:02:32.9045 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 6 object(s).
+Total: 320 kB (240), Component: 268 kB (158), Asset: 38.7 kB (13), String Table: 7.63 kB, GameObject: 2.63 kB (40), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:02:35.0369 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 6 object(s).
+Total: 408 kB (246), Component: 355 kB (163), Asset: 38.7 kB (13), String Table: 7.64 kB, GameObject: 2.69 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:03:13.1163 [INFO; Root]  Client(id = 2, address = 26.133.55.159:57952) disconnected: 2-End of file
+2026-04-30 20:03:13.1299 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Disconnection [account = bublik?, address = 26.133.55.159]
+2026-04-30 20:03:13.1299 [INFO; Root]  Client 2 disconnecting temporarily.
+2026-04-30 20:03:13.1300 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 2 object(s).
+Total: 408 kB (244), Component: 355 kB (163), Asset: 38.7 kB (13), String Table: 7.64 kB, GameObject: 2.69 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 198 B (1), OcclusionSettings: 76 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:03:17.7813 [INFO; Root]  Client(id = 4, address = 26.133.55.159:58320) connected
+2026-04-30 20:03:17.8257 [DEBUG; Root]  Client(id = 4, address = 26.133.55.159:58320) model validated
+2026-04-30 20:03:17.8710 [INFO; Authentication]  Client(id = 4, address = 26.133.55.159) authenticated.
+2026-04-30 20:03:17.8711 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Connection [account = bublik?, address = 26.133.55.159]
+2026-04-30 20:04:02.5140 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 408 kB (245), Component: 355 kB (163), Asset: 38.7 kB (13), String Table: 7.64 kB, GameObject: 2.69 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 198 B (1), SceneSubscriptions: 104 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:02.5140 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 408 kB (246), Component: 355 kB (163), Asset: 38.7 kB (13), String Table: 7.64 kB, GameObject: 2.69 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 104 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:07.4300 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 408 kB (247), Component: 355 kB (164), Asset: 38.7 kB (13), String Table: 7.64 kB, GameObject: 2.69 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:16.5164 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 1 object(s).
+Total: 408 kB (246), Component: 355 kB (163), Asset: 38.7 kB (13), String Table: 7.66 kB, GameObject: 2.69 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:34.7167 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 20 object(s).
+Total: 311 kB (226), Component: 259 kB (147), Asset: 38.7 kB (13), String Table: 7.66 kB, GameObject: 2.39 kB (37), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:35.0992 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 20 object(s).
+Total: 408 kB (246), Component: 355 kB (163), Asset: 38.7 kB (13), String Table: 7.66 kB, GameObject: 2.69 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:42.4370 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 7 object(s).
+Total: 320 kB (239), Component: 267 kB (157), Asset: 38.7 kB (13), String Table: 7.67 kB, GameObject: 2.64 kB (40), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:42.4381 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 6 object(s).
+Total: 312 kB (245), Component: 260 kB (162), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 2.74 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:43.7901 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 20 object(s).
+Total: 311 kB (225), Component: 259 kB (146), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 2.41 kB (37), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:04:49.5186 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 20 object(s).
+Total: 313 kB (245), Component: 260 kB (162), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 2.76 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:07:22.6782 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 20 object(s).
+Total: 311 kB (225), Component: 259 kB (146), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 2.41 kB (37), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:07:23.1259 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 20 object(s).
+Total: 322 kB (245), Component: 270 kB (162), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 2.76 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:09:00.6518 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 20 object(s).
+Total: 311 kB (225), Component: 259 kB (146), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 2.41 kB (37), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:09:01.0308 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 20 object(s).
+Total: 313 kB (245), Component: 260 kB (162), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 2.76 kB (41), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:10:15.4052 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 21 object(s).
+Total: 325 kB (266), Component: 272 kB (179), Asset: 38.7 kB (13), String Table: 7.69 kB, GameObject: 3 kB (45), AssetPath: 1.23 kB (18), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:17.0372 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 325 kB (267), Component: 272 kB (179), Asset: 38.7 kB (13), String Table: 7.75 kB, GameObject: 3 kB (45), AssetPath: 1.31 kB (19), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:17.0373 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 328 kB (268), Component: 272 kB (179), Asset: 41.6 kB (14), String Table: 7.75 kB, GameObject: 3 kB (45), AssetPath: 1.31 kB (19), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:17.0373 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 328 kB (269), Component: 272 kB (179), Asset: 41.6 kB (14), String Table: 7.75 kB, GameObject: 3 kB (45), AssetPath: 1.4 kB (20), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:17.0374 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 328 kB (270), Component: 272 kB (179), Asset: 41.6 kB (14), String Table: 7.75 kB, GameObject: 3 kB (45), AssetPath: 1.49 kB (21), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:17.0374 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 328 kB (271), Component: 272 kB (179), Asset: 41.6 kB (14), String Table: 7.75 kB, GameObject: 3 kB (45), AssetPath: 1.58 kB (22), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:17.0374 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 328 kB (272), Component: 272 kB (179), Asset: 41.6 kB (14), String Table: 7.75 kB, GameObject: 3 kB (45), AssetPath: 1.67 kB (23), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:17.0375 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 22 object(s).
+Total: 330 kB (294), Component: 273 kB (195), Asset: 41.6 kB (14), String Table: 7.84 kB, GameObject: 3.32 kB (51), AssetPath: 1.67 kB (23), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:12:25.6931 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 22 object(s).
+Total: 331 kB (316), Component: 274 kB (211), Asset: 41.6 kB (14), String Table: 7.84 kB, GameObject: 3.81 kB (57), AssetPath: 1.67 kB (23), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:13:00.5360 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 331 kB (317), Component: 274 kB (211), Asset: 41.6 kB (14), String Table: 7.91 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:13:00.5360 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 334 kB (318), Component: 274 kB (211), Asset: 44.6 kB (15), String Table: 7.98 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:13:01.2781 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 334 kB (319), Component: 274 kB (212), Asset: 44.6 kB (15), String Table: 7.98 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1770 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 337 kB (320), Component: 274 kB (212), Asset: 47.5 kB (16), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1771 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 340 kB (321), Component: 274 kB (212), Asset: 50.5 kB (17), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1772 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 343 kB (322), Component: 274 kB (212), Asset: 53.5 kB (18), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1773 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 346 kB (323), Component: 274 kB (212), Asset: 56.4 kB (19), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1774 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 349 kB (324), Component: 274 kB (212), Asset: 59.4 kB (20), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1775 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 352 kB (325), Component: 274 kB (212), Asset: 62.4 kB (21), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1776 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 355 kB (326), Component: 274 kB (212), Asset: 65.4 kB (22), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1777 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 358 kB (327), Component: 274 kB (212), Asset: 68.3 kB (23), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1778 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 361 kB (328), Component: 274 kB (212), Asset: 71.3 kB (24), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1779 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 364 kB (329), Component: 274 kB (212), Asset: 74.3 kB (25), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1780 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 367 kB (330), Component: 274 kB (212), Asset: 77.2 kB (26), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.74 kB (24), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1780 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 367 kB (331), Component: 274 kB (212), Asset: 77.2 kB (26), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.83 kB (25), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1780 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 367 kB (332), Component: 274 kB (212), Asset: 77.2 kB (26), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1781 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 370 kB (333), Component: 274 kB (212), Asset: 80.2 kB (27), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1782 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 373 kB (334), Component: 274 kB (212), Asset: 83.2 kB (28), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1783 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 376 kB (335), Component: 274 kB (212), Asset: 86.1 kB (29), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1784 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 379 kB (336), Component: 274 kB (212), Asset: 89.1 kB (30), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1785 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 382 kB (337), Component: 274 kB (212), Asset: 92.1 kB (31), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1786 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 385 kB (338), Component: 274 kB (212), Asset: 95.1 kB (32), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1787 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 388 kB (339), Component: 274 kB (212), Asset: 98 kB (33), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1788 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 391 kB (340), Component: 274 kB (212), Asset: 101 kB (34), String Table: 8.05 kB, GameObject: 3.81 kB (57), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:15:58.1789 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 19 object(s).
+Total: 393 kB (359), Component: 276 kB (225), Asset: 101 kB (34), String Table: 8.23 kB, GameObject: 4.14 kB (63), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:16:08.5638 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 2 object(s).
+Total: 393 kB (361), Component: 276 kB (226), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 4.2 kB (64), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:16:08.5639 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 49 object(s).
+Total: 396 kB (410), Component: 277 kB (254), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 5.95 kB (85), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:16:54.0462 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 49 object(s).
+Total: 393 kB (361), Component: 276 kB (226), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 4.2 kB (64), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:16:56.6058 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 49 object(s).
+Total: 396 kB (410), Component: 277 kB (254), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 5.95 kB (85), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:17:01.0116 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 49 object(s).
+Total: 393 kB (361), Component: 276 kB (226), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 4.2 kB (64), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:17:19.8128 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 49 object(s).
+Total: 396 kB (410), Component: 277 kB (254), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 5.95 kB (85), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:17:25.7581 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 49 object(s).
+Total: 393 kB (361), Component: 276 kB (226), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 4.2 kB (64), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:17:29.3753 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 49 object(s).
+Total: 396 kB (410), Component: 277 kB (254), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 5.95 kB (85), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:17:35.8898 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 49 object(s).
+Total: 393 kB (361), Component: 276 kB (226), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 4.2 kB (64), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:18:00.8457 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 45 object(s).
+Total: 396 kB (406), Component: 277 kB (250), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 5.95 kB (85), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 396 B (2), SceneSubscriptions: 120 B (2), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:18:50.9268 [INFO; Root]  Client(id = 4, address = 26.133.55.159:58320) disconnected: 2-End of file
+2026-04-30 20:18:50.9355 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Disconnection [account = bublik?, address = 26.133.55.159]
+2026-04-30 20:18:50.9357 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 2 object(s).
+Total: 396 kB (404), Component: 277 kB (250), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 5.95 kB (85), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), Avatar: 198 B (1), OcclusionSettings: 76 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:18:51.4750 [INFO; Root]  Client(id = 3, address = 127.0.0.1:64374) disconnected: 2-End of file
+2026-04-30 20:18:51.4780 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Disconnection [account = Makarius, address = 127.0.0.1]
+2026-04-30 20:18:51.4790 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 2 object(s).
+Total: 395 kB (402), Component: 277 kB (250), Asset: 101 kB (34), String Table: 8.25 kB, GameObject: 5.95 kB (85), AssetPath: 1.92 kB (26), LightmapSettings: 935 B (1), RenderSettings: 526 B (1), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 20:18:51.4791 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Shutting down because no users are connected.
+2026-04-30 20:18:51.5270 [INFO;  .⁑]  Stopping room 0
+2026-04-30 20:18:51.5282 [DEBUG; KS.SceneFusion2.Server.srAnalytics]  Sending analytics data...
+2026-04-30 20:18:51.5450 [ERROR; KS.SceneFusion2.Server.srAnalytics]  Запрошенное имя верно, но данные запрошенного типа не найдены. (api.mixpanel.com:443)
+2026-04-30 20:18:54.5299 [INFO; Root]  Closing TCP port 8000

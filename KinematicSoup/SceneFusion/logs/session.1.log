@@ -1,0 +1,20 @@
+2026-04-30 14:19:52.9395 [WARNING] Unable to sync reference to Mesh pb_Mesh-25236
+2026-04-30 14:19:52.9415 [WARNING] Unable to sync reference to Mesh pb_Mesh-25236
+2026-04-30 14:19:52.9420 [WARNING] Unable to sync reference to Mesh pb_Mesh-58948
+2026-04-30 14:19:52.9420 [WARNING] Unable to sync reference to Mesh pb_Mesh-58948
+2026-04-30 14:19:52.9420 [WARNING] Unable to sync reference to Mesh pb_Mesh-38724
+2026-04-30 14:19:52.9430 [WARNING] Unable to sync reference to Mesh pb_Mesh-38724
+2026-04-30 14:19:52.9515 [WARNING] Unable to sync reference to Mesh pb_Mesh-74784
+2026-04-30 14:19:52.9697 [WARNING] Unable to sync reference to Mesh pb_Mesh-74784
+2026-04-30 14:19:52.9749 [WARNING] Unable to sync reference to Mesh pb_Mesh-77716
+2026-04-30 14:19:52.9780 [WARNING] Unable to sync reference to Mesh pb_Mesh-77716
+2026-04-30 14:19:52.9790 [WARNING] Unable to sync reference to Mesh pb_Mesh-107958
+2026-04-30 14:19:52.9790 [WARNING] Unable to sync reference to Mesh pb_Mesh-107958
+2026-04-30 14:19:52.9965 [WARNING] Unable to sync reference to Mesh pb_Mesh-196030
+2026-04-30 14:19:52.9976 [WARNING] Unable to sync reference to Mesh pb_Mesh-196030
+2026-04-30 14:19:53.0088 [WARNING] Unable to sync reference to Mesh pb_Mesh-234200
+2026-04-30 14:19:53.0122 [WARNING] Reference to missing object found on ProBuilderDefault (Material). Path: m_SavedProperties.m_TexEnvs.Array.data[5].second.m_Texture. Missing objects cannot be synced and the reference will be set to null for other users.
+2026-04-30 14:19:53.0122 [WARNING] Reference to missing object found on ProBuilderDefault (Material). Path: m_SavedProperties.m_TexEnvs.Array.data[6].second.m_Texture. Missing objects cannot be synced and the reference will be set to null for other users.
+2026-04-30 14:19:53.0139 [WARNING] Reference to missing object found on ProBuilderDefault (Material). Path: m_SavedProperties.m_TexEnvs.Array.data[12].second.m_Texture. Missing objects cannot be synced and the reference will be set to null for other users.
+2026-04-30 14:19:53.0139 [WARNING] Reference to missing object found on ProBuilderDefault (Material). Path: m_SavedProperties.m_TexEnvs.Array.data[14].second.m_Texture. Missing objects cannot be synced and the reference will be set to null for other users.
+2026-04-30 14:19:53.0184 [WARNING] Unable to sync reference to Mesh pb_Mesh-234200

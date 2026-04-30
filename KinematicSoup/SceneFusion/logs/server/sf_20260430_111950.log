@@ -1,0 +1,69 @@
+2026-04-30 14:19:50.7124 [INFO; Root]  KinematicSoup Technologies Inc.
+2026-04-30 14:19:50.7175 [INFO; Root]  Scene Fusion Server 2.0.4asl
+2026-04-30 14:19:50.7462 [DEBUG; Root]  Loading Asset Scripts
+2026-04-30 14:19:50.7474 [DEBUG; Root]  Loading Room Configs
+2026-04-30 14:19:50.7493 [DEBUG; Root]  Loading entity prefabs
+2026-04-30 14:19:50.7493 [DEBUG; Root]  Loading entity instances
+2026-04-30 14:19:50.7498 [DEBUG; Root]  Initializing scripts
+2026-04-30 14:19:50.7580 [INFO; Root]  Loading config.json
+2026-04-30 14:19:50.7583 [INFO; Root]  ProjectId: 1
+2026-04-30 14:19:50.7583 [INFO; Root]  Tier: SF Unity LAN
+2026-04-30 14:19:50.7583 [INFO; Root]  Terrain Editing: True
+2026-04-30 14:19:50.7583 [INFO; Root]  Object Limit: Unlimited
+2026-04-30 14:19:50.8003 [DEBUG; Root]  Room setup complete
+2026-04-30 14:19:50.8007 [INFO;  .⁑]  Starting room 0
+2026-04-30 14:19:50.8008 [INFO; Root]  Sending client updates every 6 frames
+2026-04-30 14:19:50.8009 [INFO; Root]  Setting player limit to 2
+2026-04-30 14:19:50.8009 [INFO; Root]  Opening TCP port 8000
+2026-04-30 14:19:52.2607 [INFO; Root]  Client(id = 1, address = 127.0.0.1:55886) connected
+2026-04-30 14:19:52.2642 [DEBUG; Root]  Client(id = 1, address = 127.0.0.1:55886) model validated
+2026-04-30 14:19:52.2927 [INFO; Authentication]  Client(id = 1, address = 127.0.0.1) authenticated.
+2026-04-30 14:19:52.2942 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Connection [account = Makarius, address = 127.0.0.1]
+2026-04-30 14:19:52.8716 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 85 B (1), Config: 53 B (1), String Table: 32 B
+2026-04-30 14:19:52.8727 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 168 B (2), String Table: 71 B, Config: 53 B (1), SceneSubscriptions: 44 B (1)
+2026-04-30 14:19:52.8736 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 193 B (3), String Table: 80 B, Config: 53 B (1), SceneSubscriptions: 44 B (1), SceneLock: 16 B (1)
+2026-04-30 14:19:52.8742 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 474 B (4), Avatar: 198 B (1), String Table: 163 B, Config: 53 B (1), SceneSubscriptions: 44 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9070 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 680 B (5), String Table: 284 B, Avatar: 198 B (1), AssetPath: 69 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9071 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 791 B (6), String Table: 326 B, Avatar: 198 B (1), AssetPath: 138 B (2), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9071 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 925 B (7), String Table: 391 B, AssetPath: 207 B (3), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9073 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 1.08 kB (8), String Table: 498 B, AssetPath: 259 B (4), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9073 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 1.27 kB (9), String Table: 612 B, AssetPath: 328 B (5), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9073 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 1.42 kB (10), String Table: 694 B, AssetPath: 397 B (6), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9078 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 5.39 kB (11), Asset: 2.92 kB (1), String Table: 1.74 kB, AssetPath: 397 B (6), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9080 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 8.4 kB (12), Asset: 5.84 kB (2), String Table: 1.85 kB, AssetPath: 397 B (6), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9081 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 8.5 kB (13), Asset: 5.84 kB (2), String Table: 1.87 kB, AssetPath: 466 B (7), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9085 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 12.2 kB (14), Asset: 9.27 kB (3), String Table: 2.09 kB, AssetPath: 466 B (7), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9086 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 12.2 kB (15), Asset: 9.27 kB (3), String Table: 2.1 kB, AssetPath: 535 B (8), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9086 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 12.4 kB (16), Asset: 9.27 kB (3), String Table: 2.21 kB, AssetPath: 604 B (9), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9086 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 12.6 kB (17), Asset: 9.27 kB (3), String Table: 2.32 kB, AssetPath: 673 B (10), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9090 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 19.4 kB (18), Asset: 14.6 kB (4), String Table: 3.78 kB, AssetPath: 673 B (10), Avatar: 198 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), SceneLock: 16 B (1)
+2026-04-30 14:20:00.9108 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 82 object(s).
+Total: 63 kB (100), Component: 38.2 kB (62), Asset: 14.6 kB (4), String Table: 6.61 kB, GameObject: 1.01 kB (15), LightmapSettings: 935 B (1), AssetPath: 673 B (10), RenderSettings: 526 B (1), Avatar: 198 B (1), OcclusionSettings: 76 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 14:21:51.5171 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 63.2 kB (101), Component: 38.2 kB (62), Asset: 14.6 kB (4), String Table: 6.75 kB, GameObject: 1.01 kB (15), LightmapSettings: 935 B (1), AssetPath: 762 B (11), RenderSettings: 526 B (1), Avatar: 198 B (1), OcclusionSettings: 76 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 14:21:51.5172 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Created 1 object(s).
+Total: 63.3 kB (102), Component: 38.2 kB (62), Asset: 14.7 kB (5), String Table: 6.79 kB, GameObject: 1.01 kB (15), LightmapSettings: 935 B (1), AssetPath: 762 B (11), RenderSettings: 526 B (1), Avatar: 198 B (1), OcclusionSettings: 76 B (1), SceneSubscriptions: 60 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 14:22:05.6552 [INFO; Root]  Client(id = 1, address = 127.0.0.1:55886) disconnected: 2-End of file
+2026-04-30 14:22:05.6707 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Disconnection [account = Makarius, address = 127.0.0.1]
+2026-04-30 14:22:05.6753 [DEBUG; KS.SceneFusion2.Server.srObjectManager]  Deleted 2 object(s).
+Total: 63 kB (100), Component: 38.2 kB (62), Asset: 14.7 kB (5), String Table: 6.79 kB, GameObject: 1.01 kB (15), LightmapSettings: 935 B (1), AssetPath: 762 B (11), RenderSettings: 526 B (1), OcclusionSettings: 76 B (1), Config: 53 B (1), Scene: 28 B (1), SceneLock: 16 B (1), Hierarchy: 16 B (1)
+2026-04-30 14:22:05.6762 [INFO; KS.SceneFusion2.Server.srAuthenticationManager]  Shutting down because no users are connected.
+2026-04-30 14:22:08.6716 [INFO; Root]  Closing TCP port 8000
